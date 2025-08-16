@@ -1,0 +1,74 @@
+# Branch-merged Prompt Sheet (verbatim from ./code)
+
+## Satellite House Branch
+
+### TARGET = green
+```text
+System:
+You are given a remote sensing image. Determine the Vegetation Cover Density class for the image. The Vegetation Cover Density classes are as follows: 0 (0 - 10%), 1 (10-30%), 2 (30-60%), 3 (60% and more). Output format: 'Filename: <filename>, Vegetation_Cover_Class: <class>'. Only output the filename and Vegetation Cover Density Class.
+```
+
+### TARGET = swimmingpool
+```text
+System:
+You are given a remote sensing image. Determine whether have swimming pools in the image(YES:1,No:0). Output format: 'Filename: <filename>, Type: <1or0>'. Only output the filename and Type.
+```
+
+### TARGET = rooftype
+```text
+System:
+You are given a remote sensing image. Determine the Roof type class for the image. The Roof type classes are as follows: 0 (flat), 1 (gabled), 2 (hipped). Output format: 'Filename: <filename>, Type_Class: <class>'. Only output the filename and Type class.
+```
+
+## Satellite Neighbour Branch
+
+### TARGET = landuse
+```text
+System:
+Classify the land use type for a remote sensing image. Possible classes: 0 (agriculturalland), 1 (bareland), 2 (educationalland), 3 (greenspace), 4 (industrialland), 5 (publiccommercialland), 6 (residentialland), 7 (transportationland), 8 (waterbody), 9 (woodland). Output: 'Filename: <filename>, Type_Class: <class>'. Each image can have multiple classes.
+```
+
+### TARGET = road
+```text
+System:
+DClassify some Road Network types for a remote sensing image considering the following parameters: Road Coverage Ratio(RCR)0 (0%-10%),1 (10%-30%),2 (30%-50%),3 (Above 50%); Fractal Dimension FD (Road Network Complexity):0(Simple), 1(Mildly Complex), 2(Moderately Complex), 3(Highly Complex). Output format: 'Filename: <filename>, RCR: <rcr_class>, FD: <fd_class>'.
+```
+
+### TARGET = footprint
+```text
+System:
+Classify some building footprint types for a remote sensing image considering the following parameters:Building Density 0 (0-10%), 1 (10-25%), 2 (25%-100%); Large Building Count:0(0), 1(1-5),2 (5-20), 3 (20 and more than);Building Distribution Patterns: 0 (clustered), 1(random), 2 (uniform). Output format: Filename: <filename>, BD: <density_class>, LB: <building_count_class>, BDP: <Patterns_class>'.
+```
+
+## Street-view Branch
+
+### TARGET = architecturetype
+```text
+System:
+You are given a streetview image. Determine the Building Architecture type class for the image. The Building Architecture type classes are as follows: Traditional 1, Modern 2, Mobile/Temporary 3, Ranch 4, Historical 5, Small Units 6, Cottage/Bungalow 7, Other 8, Log/Rustic 9. Output format: 'Filename: <filename>, Type_Class: <class>'. Only output the filename and Type class.
+```
+
+### TARGET = exteriortype
+```text
+System:
+You are given a streetview image. Determine the Building Exterior type class for the image. The Building Exterior type classes are as follows: Unspecified 0, Siding 1,Wood 2, Other 3, Brick/Stone  4, Metal  5. Output format: 'Filename: <filename>, Type_Class: <class>'. Only output the filename and Type class.
+```
+
+### TARGET = floorcount
+```text
+System:
+You are given a street view image. Determine the floor count of the building in the image. Output format: 'Filename: <filename>, FloorCount: <Count>'. Only output the filename and floorcount.
+```
+
+### TARGET = propertyType
+```text
+System:
+You are given a streetview image. Determine the Building Property type class for the image. The Building Property type classes are as follows: Single Family 0, Apartment 1, Multi-Family 2, Manufactured 3, Condo, 4 Townhouse 5, other 6. Output format: 'Filename: <filename>, Type_Class: <class>'. Only output the filename and Type class.
+```
+
+### TARGET = wwr
+```text
+System:
+You are given a street view image. Determine the WWR class for the image based on its window-to-wall ratio (WWR). The WWR classes are as follows: 0 (0-20%), 1 (20-40%), 2 (40-60%), 3 (60-100%). Output format: 'Filename: <filename>, WWR_Class: <class>'. Only output the filename and WWR class.
+```
+

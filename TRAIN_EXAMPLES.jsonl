@@ -1,0 +1,102 @@
+{"task": "architecturetype", "image": "data/architecturetype/images/39.269087_-81.528091.jpeg", "expected_output": "1"}
+{"task": "architecturetype", "image": "data/architecturetype/images/44.22433_-70.516292.jpeg", "expected_output": "1"}
+{"task": "architecturetype", "image": "data/architecturetype/images/38.961262_-94.827735.jpeg", "expected_output": "1"}
+{"task": "architecturetype", "image": "data/architecturetype/images/38.650774_-76.870054.jpeg", "expected_output": "1"}
+{"task": "architecturetype", "image": "data/architecturetype/images/38.314761_-81.574458.jpeg", "expected_output": "1"}
+{"task": "architecturetype", "image": "data/architecturetype/images/38.954355_-76.580315.jpeg", "expected_output": "1"}
+{"task": "architecturetype", "image": "data/architecturetype/images/39.267103_-81.527035.jpeg", "expected_output": "1"}
+{"task": "architecturetype", "image": "data/architecturetype/images/38.35696_-81.741314.jpeg", "expected_output": "1"}
+{"task": "architecturetype", "image": "data/architecturetype/images/35.312715_-97.470932.jpeg", "expected_output": "1"}
+{"task": "architecturetype", "image": "data/architecturetype/images/38.859012_-94.681976.jpeg", "expected_output": "1"}
+{"task": "exteriortype", "image": "data/exteriortype/images/44.919495_-73.122186.jpeg", "expected_output": "1"}
+{"task": "exteriortype", "image": "data/exteriortype/images/42.845482_-106.310165.jpeg", "expected_output": "1"}
+{"task": "exteriortype", "image": "data/exteriortype/images/44.920316_-73.121529.jpeg", "expected_output": "1"}
+{"task": "exteriortype", "image": "data/exteriortype/images/38.982411_-94.663482.jpeg", "expected_output": "1"}
+{"task": "exteriortype", "image": "data/exteriortype/images/39.100355_-108.596109.jpeg", "expected_output": "1"}
+{"task": "exteriortype", "image": "data/exteriortype/images/41.582302_-93.830433.jpeg", "expected_output": "1"}
+{"task": "exteriortype", "image": "data/exteriortype/images/44.22496_-70.515958.jpeg", "expected_output": "1"}
+{"task": "exteriortype", "image": "data/exteriortype/images/35.213867_-80.907157.jpeg", "expected_output": "1"}
+{"task": "exteriortype", "image": "data/exteriortype/images/39.450465_-75.734657.jpeg", "expected_output": "1"}
+{"task": "exteriortype", "image": "data/exteriortype/images/39.796366_-75.533749.jpeg", "expected_output": "1"}
+{"task": "floorcount", "image": "data/floorcount/images/36.086484_-94.215992.jpeg", "expected_output": "1"}
+{"task": "floorcount", "image": "data/floorcount/images/27.699259_-82.378929.jpeg", "expected_output": "1"}
+{"task": "floorcount", "image": "data/floorcount/images/35.529834_-98.691506.jpeg", "expected_output": "1"}
+{"task": "floorcount", "image": "data/floorcount/images/21.470339_-157.997755.jpeg", "expected_output": "1"}
+{"task": "floorcount", "image": "data/floorcount/images/33.957801_-83.376512.jpeg", "expected_output": "1"}
+{"task": "floorcount", "image": "data/floorcount/images/35.201726_-97.438861.jpeg", "expected_output": "1"}
+{"task": "floorcount", "image": "data/floorcount/images/34.033708_-81.050109.jpeg", "expected_output": "1"}
+{"task": "floorcount", "image": "data/floorcount/images/33.568157_-112.162062.jpeg", "expected_output": "1"}
+{"task": "floorcount", "image": "data/floorcount/images/34.174133_-80.795377.jpeg", "expected_output": "1"}
+{"task": "floorcount", "image": "data/floorcount/images/33.948563_-83.384547.jpeg", "expected_output": "1"}
+{"task": "propertyType", "image": "data/propertyType/images/30.333257_-89.729331.jpeg", "expected_output": "0"}
+{"task": "propertyType", "image": "data/propertyType/images/39.739796_-75.647183.jpeg", "expected_output": "0"}
+{"task": "propertyType", "image": "data/propertyType/images/39.985994_-74.783005.jpeg", "expected_output": "0"}
+{"task": "propertyType", "image": "data/propertyType/images/33.504337_-82.074555.jpeg", "expected_output": "0"}
+{"task": "propertyType", "image": "data/propertyType/images/39.33269_-84.566131.jpeg", "expected_output": "0"}
+{"task": "propertyType", "image": "data/propertyType/images/36.150498_-95.953211.jpeg", "expected_output": "0"}
+{"task": "propertyType", "image": "data/propertyType/images/43.531909_-96.681726.jpeg", "expected_output": "0"}
+{"task": "propertyType", "image": "data/propertyType/images/44.918755_-73.120836.jpeg", "expected_output": "0"}
+{"task": "propertyType", "image": "data/propertyType/images/35.312715_-97.470932.jpeg", "expected_output": "0"}
+{"task": "propertyType", "image": "data/propertyType/images/30.337131_-89.831676.jpeg", "expected_output": "0"}
+{"task": "green", "image": "data/green/images/371.png", "expected_output": "3"}
+{"task": "green", "image": "data/green/images/215.png", "expected_output": "3"}
+{"task": "green", "image": "data/green/images/271.png", "expected_output": "3"}
+{"task": "green", "image": "data/green/images/272.png", "expected_output": "3"}
+{"task": "green", "image": "data/green/images/225.png", "expected_output": "3"}
+{"task": "green", "image": "data/green/images/306.png", "expected_output": "3"}
+{"task": "green", "image": "data/green/images/213.png", "expected_output": "3"}
+{"task": "green", "image": "data/green/images/368.png", "expected_output": "3"}
+{"task": "green", "image": "data/green/images/380.png", "expected_output": "3"}
+{"task": "green", "image": "data/green/images/202.png", "expected_output": "3"}
+{"task": "swimmingpool", "image": "data/swimmingpool/images/005.jpg", "expected_output": "0"}
+{"task": "swimmingpool", "image": "data/swimmingpool/images/049.jpg", "expected_output": "0"}
+{"task": "swimmingpool", "image": "data/swimmingpool/images/043.jpg", "expected_output": "0"}
+{"task": "swimmingpool", "image": "data/swimmingpool/images/033.jpg", "expected_output": "0"}
+{"task": "swimmingpool", "image": "data/swimmingpool/images/031.jpg", "expected_output": "0"}
+{"task": "swimmingpool", "image": "data/swimmingpool/images/012.jpg", "expected_output": "0"}
+{"task": "swimmingpool", "image": "data/swimmingpool/images/034.jpg", "expected_output": "0"}
+{"task": "swimmingpool", "image": "data/swimmingpool/images/028.jpg", "expected_output": "0"}
+{"task": "swimmingpool", "image": "data/swimmingpool/images/099.jpg", "expected_output": "0"}
+{"task": "swimmingpool", "image": "data/swimmingpool/images/078.jpg", "expected_output": "0"}
+{"task": "wwr", "image": "data/wwr/images/02214.jpg", "expected_output": "0"}
+{"task": "wwr", "image": "data/wwr/images/01140.jpg", "expected_output": "0"}
+{"task": "wwr", "image": "data/wwr/images/00083.jpg", "expected_output": "0"}
+{"task": "wwr", "image": "data/wwr/images/00856.jpg", "expected_output": "0"}
+{"task": "wwr", "image": "data/wwr/images/01843.jpg", "expected_output": "0"}
+{"task": "wwr", "image": "data/wwr/images/01678.jpg", "expected_output": "0"}
+{"task": "wwr", "image": "data/wwr/images/00977.jpg", "expected_output": "0"}
+{"task": "wwr", "image": "data/wwr/images/02680.jpg", "expected_output": "0"}
+{"task": "wwr", "image": "data/wwr/images/00480.jpg", "expected_output": "0"}
+{"task": "wwr", "image": "data/wwr/images/00369.jpg", "expected_output": "0"}
+{"task": "rooftype", "image": "data/rooftype/images/TopViewx-76.83700848571428x38.677171385714296.png", "expected_output": "0"}
+{"task": "rooftype", "image": "data/rooftype/images/mapbox_image_368491623_house.png", "expected_output": "0"}
+{"task": "rooftype", "image": "data/rooftype/images/mapbox_image_40714376_house.png", "expected_output": "0"}
+{"task": "rooftype", "image": "data/rooftype/images/mapbox_image_247514586_house.png", "expected_output": "0"}
+{"task": "rooftype", "image": "data/rooftype/images/TopViewx-76.76154059999999x38.6942385.png", "expected_output": "0"}
+{"task": "rooftype", "image": "data/rooftype/images/mapbox_image_248163871_house.png", "expected_output": "0"}
+{"task": "rooftype", "image": "data/rooftype/images/mapbox_image_33302889_house.png", "expected_output": "0"}
+{"task": "rooftype", "image": "data/rooftype/images/mapbox_image_298890176_house.png", "expected_output": "0"}
+{"task": "rooftype", "image": "data/rooftype/images/TopViewx-76.99442414x38.82346342.png", "expected_output": "0"}
+{"task": "rooftype", "image": "data/rooftype/images/TopViewx-71.05774089090909x42.35787627272727.png", "expected_output": "0"}
+{"task": "landuse", "image": "data/landuse/images/873.png", "expected_output": "7"}
+{"task": "landuse", "image": "data/landuse/images/921.png", "expected_output": "8"}
+{"task": "landuse", "image": "data/landuse/images/518.png", "expected_output": "1,9"}
+{"task": "landuse", "image": "data/landuse/images/619.png", "expected_output": "3,6,7"}
+{"task": "landuse", "image": "data/landuse/images/119.png", "expected_output": "0"}
+{"task": "landuse", "image": "data/landuse/images/82.png", "expected_output": "3,7"}
+{"task": "landuse", "image": "data/landuse/images/551.png", "expected_output": "2,6,7"}
+{"task": "landuse", "image": "data/landuse/images/1112.png", "expected_output": "6,7,9"}
+{"task": "landuse", "image": "data/landuse/images/982.png", "expected_output": "7,8"}
+{"task": "landuse", "image": "data/landuse/images/386.png", "expected_output": "0,7"}
+{"task": "road", "image": "data/road/images/157050_sat.jpg", "expected_output": "RCR:1, FD:3"}
+{"task": "road", "image": "data/road/images/831156_sat.jpg", "expected_output": "RCR:0, FD:3"}
+{"task": "footprint", "image": "data/footprint/images/23429080_15_2.jpg", "expected_output": "BD:1, LB:2, BDP:2"}
+{"task": "footprint", "image": "data/footprint/images/23429080_15_1.jpg", "expected_output": "BD:1, LB:1, BDP:1"}
+{"task": "footprint", "image": "data/footprint/images/23879080_15_2.jpg", "expected_output": "BD:1, LB:1, BDP:2"}
+{"task": "footprint", "image": "data/footprint/images/22829050_15_4.jpg", "expected_output": "BD:1, LB:3, BDP:1"}
+{"task": "footprint", "image": "data/footprint/images/24179065_15_2.jpg", "expected_output": "BD:0, LB:1, BDP:0"}
+{"task": "footprint", "image": "data/footprint/images/23429020_15_2.jpg", "expected_output": "BD:2, LB:3, BDP:1"}
+{"task": "footprint", "image": "data/footprint/images/22828990_15_3.jpg", "expected_output": "BD:0, LB:2, BDP:0"}
+{"task": "footprint", "image": "data/footprint/images/22828930_15_1.jpg", "expected_output": "BD:1, LB:0, BDP:2"}
+{"task": "footprint", "image": "data/footprint/images/23879080_15_1.jpg", "expected_output": "BD:0, LB:0, BDP:0"}
+{"task": "footprint", "image": "data/footprint/images/23729035_15_3.jpg", "expected_output": "BD:1, LB:2, BDP:0"}
